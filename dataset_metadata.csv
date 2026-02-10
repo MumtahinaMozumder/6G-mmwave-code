@@ -1,0 +1,2 @@
+total_real_samples,real_train_samples,real_test_samples,synthetic_samples_added,total_training_size,random_state
+1000,800,200,1000,1800,42
